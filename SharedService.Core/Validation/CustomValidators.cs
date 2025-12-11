@@ -1,8 +1,7 @@
 ﻿using CSharpFunctionalExtensions;
-using DirectoryService.Shared;
 using FluentValidation;
 
-namespace DirectoryService.Application.Validation;
+namespace SharedService.Core.Validation;
 
 public static class CustomValidators
 {

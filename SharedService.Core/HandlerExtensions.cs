@@ -1,9 +1,8 @@
-﻿using System.Reflection;
-using DirectoryService.Application.Abstractions.Commands;
-using DirectoryService.Application.Abstractions.Queries;
-using Microsoft.Extensions.DependencyInjection;
+﻿using Microsoft.Extensions.DependencyInjection;
+using SharedService.Core.Abstractions.Commands;
+using SharedService.Core.Abstractions.Queries;
 
-namespace DirectoryService.Application.Abstractions;
+namespace SharedService.Core;
 
 public static class HandlerExtensions
 {

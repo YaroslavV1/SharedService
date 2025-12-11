@@ -1,6 +1,7 @@
-﻿using DirectoryService.Shared;
+﻿using Microsoft.AspNetCore.Http;
+using Microsoft.Extensions.Logging;
 
-namespace DirectoryService.Presentation.Middlewares;
+namespace SharedService.Framework.Middlewares;
 
 public class ExceptionHandlerMiddleware
 {

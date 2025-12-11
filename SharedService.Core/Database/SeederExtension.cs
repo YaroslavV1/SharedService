@@ -1,6 +1,6 @@
 ﻿using Microsoft.Extensions.DependencyInjection;
 
-namespace DirectoryService.Infrastructure.Seeding;
+namespace SharedService.Core.Database;
 
 public static class SeederExtension
 {

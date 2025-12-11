@@ -1,6 +1,6 @@
 ﻿using System.Data;
 
-namespace DirectoryService.Application.Database;
+namespace SharedService.Core.Database;
 
 public interface IDbConnectionFactory
 {

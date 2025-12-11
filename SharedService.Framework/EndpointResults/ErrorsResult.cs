@@ -1,8 +1,8 @@
-﻿using DirectoryService.Shared;
+﻿using Microsoft.AspNetCore.Http;
 
-namespace DirectoryService.Presentation.EndpointResults;
+namespace SharedService.Framework.EndpointResults;
 
-public sealed class ErrorsResult: IResult
+public sealed class ErrorsResult : IResult
 {
     private readonly Errors _errors;
 
@@ -18,29 +18,28 @@ public sealed class ErrorsResult: IResult
 
     public Task ExecuteAsync(HttpContext httpContext)
     {
-         ArgumentNullException.ThrowIfNull(httpContext);
+        ArgumentNullException.ThrowIfNull(httpContext);
 
-         if (!_errors.Any())
-         {
-             httpContext.Response.StatusCode = StatusCodes.Status500InternalServerError;
+        if (!_errors.Any())
+        {
+            httpContext.Response.StatusCode = StatusCodes.Status500InternalServerError;
 
-             return httpContext.Response.WriteAsJsonAsync(Envelope.Error(_errors));
-         }
+            return httpContext.Response.WriteAsJsonAsync(Envelope.Error(_errors));
+        }
 
-         var distinctErrorTypes = _errors
-              .Select(e => e.Type)
-              .Distinct()
-              .ToList();
+        var distinctErrorTypes = _errors
+            .Select(e => e.Type)
+            .Distinct()
+            .ToList();
 
-         int statusCode = distinctErrorTypes.Count > 1
-              ? StatusCodes.Status500InternalServerError
-              : GetStatusCodeFromErrorType(distinctErrorTypes.First());
+        int statusCode = distinctErrorTypes.Count > 1
+            ? StatusCodes.Status500InternalServerError
+            : GetStatusCodeFromErrorType(distinctErrorTypes.First());
 
-         var envelope = Envelope.Error(_errors);
-         httpContext.Response.StatusCode = statusCode;
+        var envelope = Envelope.Error(_errors);
+        httpContext.Response.StatusCode = statusCode;
 
-         return httpContext.Response.WriteAsJsonAsync(envelope);
-
+        return httpContext.Response.WriteAsJsonAsync(envelope);
     }
 
     private static int GetStatusCodeFromErrorType(ErrorType errorType) =>

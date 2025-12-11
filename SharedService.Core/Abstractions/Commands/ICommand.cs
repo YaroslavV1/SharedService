@@ -1,3 +1,3 @@
-﻿namespace SharedService.Core.Commands;
+﻿namespace SharedService.Core.Abstractions.Commands;
 
 public interface ICommand;

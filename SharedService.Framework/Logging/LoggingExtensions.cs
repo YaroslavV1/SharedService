@@ -1,7 +1,9 @@
+using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.DependencyInjection;
 using Serilog;
 using Serilog.Events;
 
-namespace DirectoryService.Presentation.Extensions;
+namespace SharedService.Framework.Logging;
 
 public static class LoggingExtensions
 {

@@ -1,4 +1,4 @@
-﻿namespace DirectoryService.Domain.Shared;
+﻿namespace SharedService;
 
 public abstract class Entity<TId>
     where TId : notnull
