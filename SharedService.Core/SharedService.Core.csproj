@@ -11,14 +11,23 @@
     </ItemGroup>
 
     <ItemGroup>
-      <PackageReference Include="FluentValidation" Version="12.1.1" />
-      <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.1.1" />
-      <PackageReference Include="Microsoft.Extensions.Caching.StackExchangeRedis" Version="10.0.1" />
-      <PackageReference Include="Scrutor" Version="7.0.0" />
+      <PackageReference Include="FluentValidation" Version="12.0.0" />
+      <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.0.0" />
+      <PackageReference Include="Microsoft.Extensions.Caching.StackExchangeRedis" Version="9.0.9" />
+      <PackageReference Include="Scrutor" Version="6.1.0" />
     </ItemGroup>
 
     <ItemGroup>
       <Folder Include="Abstractions\" />
     </ItemGroup>
+
+  <PropertyGroup>
+    <PackageId>Learning.Core</PackageId>
+    <Version>0.0.4</Version>
+    <Authors>YaroslavV1</Authors>
+    <Company>YaroslavV1</Company>
+    <PackageDescription>Core</PackageDescription>
+    <RepositoryUrl>https://github.com/YaroslavV1/SharedService</RepositoryUrl>
+  </PropertyGroup>
 
 </Project>

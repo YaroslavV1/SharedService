@@ -13,4 +13,13 @@
       <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="9.0.11" />
     </ItemGroup>
 
+  <PropertyGroup>
+    <PackageId>Learning.SharedKernel</PackageId>
+    <Version>0.0.3</Version>
+    <Authors>YaroslavV1</Authors>
+    <Company>YaroslavV1</Company>
+    <PackageDescription>SharedKernel</PackageDescription>
+    <RepositoryUrl>https://github.com/YaroslavV1/SharedService</RepositoryUrl>
+  </PropertyGroup>
+
 </Project>
