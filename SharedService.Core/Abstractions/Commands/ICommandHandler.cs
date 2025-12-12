@@ -1,6 +1,6 @@
 ﻿using CSharpFunctionalExtensions;
 
-namespace SharedService.Core.Commands;
+namespace SharedService.Core.Abstractions.Commands;
 
 public interface ICommandHandler<TResponse, in TCommand>
     where TCommand : ICommand

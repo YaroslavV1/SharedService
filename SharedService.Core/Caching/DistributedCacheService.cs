@@ -2,7 +2,7 @@
 using System.Text.Json;
 using Microsoft.Extensions.Caching.Distributed;
 
-namespace DirectoryService.Application.Caching;
+namespace SharedService.Core.Caching;
 
 public class DistributedCacheService : ICacheService
 {

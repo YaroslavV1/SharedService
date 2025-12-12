@@ -1,6 +1,6 @@
 ﻿using CSharpFunctionalExtensions;
 
-namespace SharedService.Core.Queries;
+namespace SharedService.Core.Abstractions.Queries;
 
 public interface IQueryHandler<TResponse, in TQuery>
     where TQuery : IQuery

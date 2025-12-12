@@ -1,6 +1,6 @@
 ﻿using System.Collections;
 
-namespace DirectoryService.Shared;
+namespace SharedService;
 
 public class Errors: IEnumerable<Error>
 {

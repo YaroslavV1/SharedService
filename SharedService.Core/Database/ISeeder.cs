@@ -1,4 +1,4 @@
-﻿namespace DirectoryService.Infrastructure.Seeding;
+﻿namespace SharedService.Core.Database;
 
 public interface ISeeder
 {

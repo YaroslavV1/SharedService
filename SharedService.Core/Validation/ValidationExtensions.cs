@@ -1,7 +1,6 @@
-﻿using DirectoryService.Shared;
-using FluentValidation.Results;
+﻿using FluentValidation.Results;
 
-namespace DirectoryService.Application.Validation;
+namespace SharedService.Core.Validation;
 
 public static class ValidationExtensions
 {

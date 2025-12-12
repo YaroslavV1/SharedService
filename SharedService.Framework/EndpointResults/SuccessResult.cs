@@ -1,7 +1,7 @@
 ﻿using System.Net;
-using DirectoryService.Shared;
+using Microsoft.AspNetCore.Http;
 
-namespace DirectoryService.Presentation.EndpointResults;
+namespace SharedService.Framework.EndpointResults;
 
 public sealed class SuccessResult<TValue> : IResult
 {

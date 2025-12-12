@@ -1,6 +1,6 @@
 ﻿using System.Text.Json.Serialization;
 
-namespace DirectoryService.Shared;
+namespace SharedService;
 
 public record Envelope
 {

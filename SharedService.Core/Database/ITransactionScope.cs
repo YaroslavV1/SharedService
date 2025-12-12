@@ -1,7 +1,6 @@
 ﻿using CSharpFunctionalExtensions;
-using DirectoryService.Shared;
 
-namespace DirectoryService.Application.Database;
+namespace SharedService.Core.Database;
 
 public interface ITransactionScope : IDisposable
 {

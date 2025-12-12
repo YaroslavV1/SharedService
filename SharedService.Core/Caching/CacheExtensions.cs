@@ -1,10 +1,11 @@
+using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace DirectoryService.Application.Caching;
+namespace SharedService.Core.Caching;
 
 public static class CacheExtensions
 {
-    private static IServiceCollection AddDistributedCache(
+    public static IServiceCollection AddDistributedCache(
         this IServiceCollection services,
         IConfiguration configuration)
     {

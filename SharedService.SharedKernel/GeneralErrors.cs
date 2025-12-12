@@ -1,4 +1,4 @@
-﻿namespace DirectoryService.Shared;
+﻿namespace SharedService;
 
 public static class GeneralErrors
 {
